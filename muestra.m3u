@@ -1,0 +1,251 @@
+#EXTM3U url-tvg="https://jorgepintomac.github.io/vexplay-web/guia.xml.gz"
+#EXTINF:-1 tvg-id="demo1" tvg-chno="1" tvg-logo="https://jorgepintomac.github.io/vexplay-web/logos/1.png" group-title="Nacionales",Canal Llano
+https://jorgepintomac.github.io/vexplay-web/canal.m3u8?c=1
+#EXTINF:-1 tvg-id="demo2" tvg-chno="2" tvg-logo="https://jorgepintomac.github.io/vexplay-web/logos/2.png" group-title="Nacionales",Señal Centro
+https://jorgepintomac.github.io/vexplay-web/canal.m3u8?c=2
+#EXTINF:-1 tvg-id="demo3" tvg-chno="3" tvg-logo="https://jorgepintomac.github.io/vexplay-web/logos/3.png" group-title="Nacionales",Occidente TV
+https://jorgepintomac.github.io/vexplay-web/canal.m3u8?c=3
+#EXTINF:-1 tvg-id="demo4" tvg-chno="4" tvg-logo="https://jorgepintomac.github.io/vexplay-web/logos/4.png" group-title="Nacionales",Costa Visión
+https://jorgepintomac.github.io/vexplay-web/canal.m3u8?c=4
+#EXTINF:-1 tvg-id="demo5" tvg-chno="5" tvg-logo="https://jorgepintomac.github.io/vexplay-web/logos/5.png" group-title="Deportes",Deporte Total
+https://jorgepintomac.github.io/vexplay-web/canal.m3u8?c=5
+#EXTINF:-1 tvg-id="demo6" tvg-chno="6" tvg-logo="https://jorgepintomac.github.io/vexplay-web/logos/6.png" group-title="Deportes",Estadio Uno
+https://jorgepintomac.github.io/vexplay-web/canal.m3u8?c=6
+#EXTINF:-1 tvg-id="demo7" tvg-chno="7" tvg-logo="https://jorgepintomac.github.io/vexplay-web/logos/7.png" group-title="Deportes",Estadio Dos
+https://jorgepintomac.github.io/vexplay-web/canal.m3u8?c=7
+#EXTINF:-1 tvg-id="demo8" tvg-chno="8" tvg-logo="https://jorgepintomac.github.io/vexplay-web/logos/8.png" group-title="Noticias",Informe 24
+https://jorgepintomac.github.io/vexplay-web/canal.m3u8?c=8
+#EXTINF:-1 tvg-id="demo9" tvg-chno="9" tvg-logo="https://jorgepintomac.github.io/vexplay-web/logos/9.png" group-title="Noticias",Hora Punta
+https://jorgepintomac.github.io/vexplay-web/canal.m3u8?c=9
+#EXTINF:-1 tvg-id="demo10" tvg-chno="10" tvg-logo="https://jorgepintomac.github.io/vexplay-web/logos/10.png" group-title="Cine y series",Cine Andino
+https://jorgepintomac.github.io/vexplay-web/canal.m3u8?c=10
+#EXTINF:-1 tvg-id="demo11" tvg-chno="11" tvg-logo="https://jorgepintomac.github.io/vexplay-web/logos/11.png" group-title="Cine y series",Función Doble
+https://jorgepintomac.github.io/vexplay-web/canal.m3u8?c=11
+#EXTINF:-1 tvg-id="demo12" tvg-chno="12" tvg-logo="https://jorgepintomac.github.io/vexplay-web/logos/12.png" group-title="Infantil",Pequeños TV
+https://jorgepintomac.github.io/vexplay-web/canal.m3u8?c=12
+#EXTINF:-1 tvg-id="demo13" tvg-chno="13" tvg-logo="https://jorgepintomac.github.io/vexplay-web/logos/13.png" group-title="Infantil",Cometa Kids
+https://jorgepintomac.github.io/vexplay-web/canal.m3u8?c=13
+#EXTINF:-1 tvg-id="demo14" tvg-chno="14" tvg-logo="https://jorgepintomac.github.io/vexplay-web/logos/14.png" group-title="Cultura",Saber Más
+https://jorgepintomac.github.io/vexplay-web/canal.m3u8?c=14
+#EXTINF:-1 tvg-id="demo15" tvg-chno="15" tvg-logo="https://jorgepintomac.github.io/vexplay-web/logos/15.png" group-title="Cultura",Tierra Viva
+https://jorgepintomac.github.io/vexplay-web/canal.m3u8?c=15
+#EXTINF:-1 tvg-id="demo16" tvg-chno="16" tvg-logo="https://jorgepintomac.github.io/vexplay-web/logos/16.png" group-title="Música",Ritmo 10
+https://jorgepintomac.github.io/vexplay-web/canal.m3u8?c=16
+#EXTINF:-1 tvg-logo="https://jorgepintomac.github.io/vexplay-web/portadas/p1.jpg" group-title="Drama",Andén sur (2024)
+https://jorgepintomac.github.io/vexplay-web/video/pelicula.mp4
+#EXTINF:-1 tvg-logo="https://jorgepintomac.github.io/vexplay-web/portadas/p2.jpg" group-title="Drama",Marea baja (2022)
+https://jorgepintomac.github.io/vexplay-web/video/pelicula.mp4
+#EXTINF:-1 tvg-logo="https://jorgepintomac.github.io/vexplay-web/portadas/p3.jpg" group-title="Drama",Carta sin sello (2021)
+https://jorgepintomac.github.io/vexplay-web/video/pelicula.mp4
+#EXTINF:-1 tvg-logo="https://jorgepintomac.github.io/vexplay-web/portadas/p4.jpg" group-title="Comedia",Dos llaves y un perro (2023)
+https://jorgepintomac.github.io/vexplay-web/video/pelicula.mp4
+#EXTINF:-1 tvg-logo="https://jorgepintomac.github.io/vexplay-web/portadas/p5.jpg" group-title="Comedia",Se vende casa (2020)
+https://jorgepintomac.github.io/vexplay-web/video/pelicula.mp4
+#EXTINF:-1 tvg-logo="https://jorgepintomac.github.io/vexplay-web/portadas/p6.jpg" group-title="Comedia",Boda a medianoche (2025)
+https://jorgepintomac.github.io/vexplay-web/video/pelicula.mp4
+#EXTINF:-1 tvg-logo="https://jorgepintomac.github.io/vexplay-web/portadas/p7.jpg" group-title="Aventura",Cumbre norte (2023)
+https://jorgepintomac.github.io/vexplay-web/video/pelicula.mp4
+#EXTINF:-1 tvg-logo="https://jorgepintomac.github.io/vexplay-web/portadas/p8.jpg" group-title="Aventura",El mapa de Inés (2022)
+https://jorgepintomac.github.io/vexplay-web/video/pelicula.mp4
+#EXTINF:-1 tvg-logo="https://jorgepintomac.github.io/vexplay-web/portadas/p9.jpg" group-title="Aventura",Ríos de sal (2024)
+https://jorgepintomac.github.io/vexplay-web/video/pelicula.mp4
+#EXTINF:-1 tvg-logo="https://jorgepintomac.github.io/vexplay-web/portadas/p10.jpg" group-title="Suspenso",Habitación 12 (2024)
+https://jorgepintomac.github.io/vexplay-web/video/pelicula.mp4
+#EXTINF:-1 tvg-logo="https://jorgepintomac.github.io/vexplay-web/portadas/p11.jpg" group-title="Suspenso",Señal perdida (2023)
+https://jorgepintomac.github.io/vexplay-web/video/pelicula.mp4
+#EXTINF:-1 tvg-logo="https://jorgepintomac.github.io/vexplay-web/portadas/p12.jpg" group-title="Infantil",Nube y Tornillo (2025)
+https://jorgepintomac.github.io/vexplay-web/video/pelicula.mp4
+#EXTINF:-1 tvg-logo="https://jorgepintomac.github.io/vexplay-web/portadas/p13.jpg" group-title="Infantil",El bosque de papel (2021)
+https://jorgepintomac.github.io/vexplay-web/video/pelicula.mp4
+#EXTINF:-1 tvg-logo="https://jorgepintomac.github.io/vexplay-web/portadas/s1.jpg" group-title="Drama",Herencia S01E01 La carta
+https://jorgepintomac.github.io/vexplay-web/video/pelicula.mp4
+#EXTINF:-1 tvg-logo="https://jorgepintomac.github.io/vexplay-web/portadas/s1.jpg" group-title="Drama",Herencia S01E02 Nadie contesta
+https://jorgepintomac.github.io/vexplay-web/video/pelicula.mp4
+#EXTINF:-1 tvg-logo="https://jorgepintomac.github.io/vexplay-web/portadas/s1.jpg" group-title="Drama",Herencia S01E03 El muro
+https://jorgepintomac.github.io/vexplay-web/video/pelicula.mp4
+#EXTINF:-1 tvg-logo="https://jorgepintomac.github.io/vexplay-web/portadas/s1.jpg" group-title="Drama",Herencia S01E04 Dos versiones
+https://jorgepintomac.github.io/vexplay-web/video/pelicula.mp4
+#EXTINF:-1 tvg-logo="https://jorgepintomac.github.io/vexplay-web/portadas/s1.jpg" group-title="Drama",Herencia S01E05 La feria
+https://jorgepintomac.github.io/vexplay-web/video/pelicula.mp4
+#EXTINF:-1 tvg-logo="https://jorgepintomac.github.io/vexplay-web/portadas/s1.jpg" group-title="Drama",Herencia S01E06 Antes de que llueva
+https://jorgepintomac.github.io/vexplay-web/video/pelicula.mp4
+#EXTINF:-1 tvg-logo="https://jorgepintomac.github.io/vexplay-web/portadas/s1.jpg" group-title="Drama",Herencia S02E01 La carta
+https://jorgepintomac.github.io/vexplay-web/video/pelicula.mp4
+#EXTINF:-1 tvg-logo="https://jorgepintomac.github.io/vexplay-web/portadas/s1.jpg" group-title="Drama",Herencia S02E02 Nadie contesta
+https://jorgepintomac.github.io/vexplay-web/video/pelicula.mp4
+#EXTINF:-1 tvg-logo="https://jorgepintomac.github.io/vexplay-web/portadas/s1.jpg" group-title="Drama",Herencia S02E03 El muro
+https://jorgepintomac.github.io/vexplay-web/video/pelicula.mp4
+#EXTINF:-1 tvg-logo="https://jorgepintomac.github.io/vexplay-web/portadas/s1.jpg" group-title="Drama",Herencia S02E04 Dos versiones
+https://jorgepintomac.github.io/vexplay-web/video/pelicula.mp4
+#EXTINF:-1 tvg-logo="https://jorgepintomac.github.io/vexplay-web/portadas/s1.jpg" group-title="Drama",Herencia S02E05 La feria
+https://jorgepintomac.github.io/vexplay-web/video/pelicula.mp4
+#EXTINF:-1 tvg-logo="https://jorgepintomac.github.io/vexplay-web/portadas/s1.jpg" group-title="Drama",Herencia S02E06 Antes de que llueva
+https://jorgepintomac.github.io/vexplay-web/video/pelicula.mp4
+#EXTINF:-1 tvg-logo="https://jorgepintomac.github.io/vexplay-web/portadas/s2.jpg" group-title="Drama",Turno de noche S01E01 La carta
+https://jorgepintomac.github.io/vexplay-web/video/pelicula.mp4
+#EXTINF:-1 tvg-logo="https://jorgepintomac.github.io/vexplay-web/portadas/s2.jpg" group-title="Drama",Turno de noche S01E02 Nadie contesta
+https://jorgepintomac.github.io/vexplay-web/video/pelicula.mp4
+#EXTINF:-1 tvg-logo="https://jorgepintomac.github.io/vexplay-web/portadas/s2.jpg" group-title="Drama",Turno de noche S01E03 El muro
+https://jorgepintomac.github.io/vexplay-web/video/pelicula.mp4
+#EXTINF:-1 tvg-logo="https://jorgepintomac.github.io/vexplay-web/portadas/s2.jpg" group-title="Drama",Turno de noche S01E04 Dos versiones
+https://jorgepintomac.github.io/vexplay-web/video/pelicula.mp4
+#EXTINF:-1 tvg-logo="https://jorgepintomac.github.io/vexplay-web/portadas/s2.jpg" group-title="Drama",Turno de noche S01E05 La feria
+https://jorgepintomac.github.io/vexplay-web/video/pelicula.mp4
+#EXTINF:-1 tvg-logo="https://jorgepintomac.github.io/vexplay-web/portadas/s2.jpg" group-title="Drama",Turno de noche S01E06 Antes de que llueva
+https://jorgepintomac.github.io/vexplay-web/video/pelicula.mp4
+#EXTINF:-1 tvg-logo="https://jorgepintomac.github.io/vexplay-web/portadas/s2.jpg" group-title="Drama",Turno de noche S02E01 La carta
+https://jorgepintomac.github.io/vexplay-web/video/pelicula.mp4
+#EXTINF:-1 tvg-logo="https://jorgepintomac.github.io/vexplay-web/portadas/s2.jpg" group-title="Drama",Turno de noche S02E02 Nadie contesta
+https://jorgepintomac.github.io/vexplay-web/video/pelicula.mp4
+#EXTINF:-1 tvg-logo="https://jorgepintomac.github.io/vexplay-web/portadas/s2.jpg" group-title="Drama",Turno de noche S02E03 El muro
+https://jorgepintomac.github.io/vexplay-web/video/pelicula.mp4
+#EXTINF:-1 tvg-logo="https://jorgepintomac.github.io/vexplay-web/portadas/s2.jpg" group-title="Drama",Turno de noche S02E04 Dos versiones
+https://jorgepintomac.github.io/vexplay-web/video/pelicula.mp4
+#EXTINF:-1 tvg-logo="https://jorgepintomac.github.io/vexplay-web/portadas/s2.jpg" group-title="Drama",Turno de noche S02E05 La feria
+https://jorgepintomac.github.io/vexplay-web/video/pelicula.mp4
+#EXTINF:-1 tvg-logo="https://jorgepintomac.github.io/vexplay-web/portadas/s2.jpg" group-title="Drama",Turno de noche S02E06 Antes de que llueva
+https://jorgepintomac.github.io/vexplay-web/video/pelicula.mp4
+#EXTINF:-1 tvg-logo="https://jorgepintomac.github.io/vexplay-web/portadas/s3.jpg" group-title="Drama",Puerto Viejo S01E01 La carta
+https://jorgepintomac.github.io/vexplay-web/video/pelicula.mp4
+#EXTINF:-1 tvg-logo="https://jorgepintomac.github.io/vexplay-web/portadas/s3.jpg" group-title="Drama",Puerto Viejo S01E02 Nadie contesta
+https://jorgepintomac.github.io/vexplay-web/video/pelicula.mp4
+#EXTINF:-1 tvg-logo="https://jorgepintomac.github.io/vexplay-web/portadas/s3.jpg" group-title="Drama",Puerto Viejo S01E03 El muro
+https://jorgepintomac.github.io/vexplay-web/video/pelicula.mp4
+#EXTINF:-1 tvg-logo="https://jorgepintomac.github.io/vexplay-web/portadas/s3.jpg" group-title="Drama",Puerto Viejo S01E04 Dos versiones
+https://jorgepintomac.github.io/vexplay-web/video/pelicula.mp4
+#EXTINF:-1 tvg-logo="https://jorgepintomac.github.io/vexplay-web/portadas/s3.jpg" group-title="Drama",Puerto Viejo S01E05 La feria
+https://jorgepintomac.github.io/vexplay-web/video/pelicula.mp4
+#EXTINF:-1 tvg-logo="https://jorgepintomac.github.io/vexplay-web/portadas/s3.jpg" group-title="Drama",Puerto Viejo S01E06 Antes de que llueva
+https://jorgepintomac.github.io/vexplay-web/video/pelicula.mp4
+#EXTINF:-1 tvg-logo="https://jorgepintomac.github.io/vexplay-web/portadas/s3.jpg" group-title="Drama",Puerto Viejo S02E01 La carta
+https://jorgepintomac.github.io/vexplay-web/video/pelicula.mp4
+#EXTINF:-1 tvg-logo="https://jorgepintomac.github.io/vexplay-web/portadas/s3.jpg" group-title="Drama",Puerto Viejo S02E02 Nadie contesta
+https://jorgepintomac.github.io/vexplay-web/video/pelicula.mp4
+#EXTINF:-1 tvg-logo="https://jorgepintomac.github.io/vexplay-web/portadas/s3.jpg" group-title="Drama",Puerto Viejo S02E03 El muro
+https://jorgepintomac.github.io/vexplay-web/video/pelicula.mp4
+#EXTINF:-1 tvg-logo="https://jorgepintomac.github.io/vexplay-web/portadas/s3.jpg" group-title="Drama",Puerto Viejo S02E04 Dos versiones
+https://jorgepintomac.github.io/vexplay-web/video/pelicula.mp4
+#EXTINF:-1 tvg-logo="https://jorgepintomac.github.io/vexplay-web/portadas/s3.jpg" group-title="Drama",Puerto Viejo S02E05 La feria
+https://jorgepintomac.github.io/vexplay-web/video/pelicula.mp4
+#EXTINF:-1 tvg-logo="https://jorgepintomac.github.io/vexplay-web/portadas/s3.jpg" group-title="Drama",Puerto Viejo S02E06 Antes de que llueva
+https://jorgepintomac.github.io/vexplay-web/video/pelicula.mp4
+#EXTINF:-1 tvg-logo="https://jorgepintomac.github.io/vexplay-web/portadas/s4.jpg" group-title="Suspenso",Código Ávila S01E01 La carta
+https://jorgepintomac.github.io/vexplay-web/video/pelicula.mp4
+#EXTINF:-1 tvg-logo="https://jorgepintomac.github.io/vexplay-web/portadas/s4.jpg" group-title="Suspenso",Código Ávila S01E02 Nadie contesta
+https://jorgepintomac.github.io/vexplay-web/video/pelicula.mp4
+#EXTINF:-1 tvg-logo="https://jorgepintomac.github.io/vexplay-web/portadas/s4.jpg" group-title="Suspenso",Código Ávila S01E03 El muro
+https://jorgepintomac.github.io/vexplay-web/video/pelicula.mp4
+#EXTINF:-1 tvg-logo="https://jorgepintomac.github.io/vexplay-web/portadas/s4.jpg" group-title="Suspenso",Código Ávila S01E04 Dos versiones
+https://jorgepintomac.github.io/vexplay-web/video/pelicula.mp4
+#EXTINF:-1 tvg-logo="https://jorgepintomac.github.io/vexplay-web/portadas/s4.jpg" group-title="Suspenso",Código Ávila S01E05 La feria
+https://jorgepintomac.github.io/vexplay-web/video/pelicula.mp4
+#EXTINF:-1 tvg-logo="https://jorgepintomac.github.io/vexplay-web/portadas/s4.jpg" group-title="Suspenso",Código Ávila S01E06 Antes de que llueva
+https://jorgepintomac.github.io/vexplay-web/video/pelicula.mp4
+#EXTINF:-1 tvg-logo="https://jorgepintomac.github.io/vexplay-web/portadas/s4.jpg" group-title="Suspenso",Código Ávila S02E01 La carta
+https://jorgepintomac.github.io/vexplay-web/video/pelicula.mp4
+#EXTINF:-1 tvg-logo="https://jorgepintomac.github.io/vexplay-web/portadas/s4.jpg" group-title="Suspenso",Código Ávila S02E02 Nadie contesta
+https://jorgepintomac.github.io/vexplay-web/video/pelicula.mp4
+#EXTINF:-1 tvg-logo="https://jorgepintomac.github.io/vexplay-web/portadas/s4.jpg" group-title="Suspenso",Código Ávila S02E03 El muro
+https://jorgepintomac.github.io/vexplay-web/video/pelicula.mp4
+#EXTINF:-1 tvg-logo="https://jorgepintomac.github.io/vexplay-web/portadas/s4.jpg" group-title="Suspenso",Código Ávila S02E04 Dos versiones
+https://jorgepintomac.github.io/vexplay-web/video/pelicula.mp4
+#EXTINF:-1 tvg-logo="https://jorgepintomac.github.io/vexplay-web/portadas/s4.jpg" group-title="Suspenso",Código Ávila S02E05 La feria
+https://jorgepintomac.github.io/vexplay-web/video/pelicula.mp4
+#EXTINF:-1 tvg-logo="https://jorgepintomac.github.io/vexplay-web/portadas/s4.jpg" group-title="Suspenso",Código Ávila S02E06 Antes de que llueva
+https://jorgepintomac.github.io/vexplay-web/video/pelicula.mp4
+#EXTINF:-1 tvg-logo="https://jorgepintomac.github.io/vexplay-web/portadas/s5.jpg" group-title="Suspenso",Norte magnético S01E01 La carta
+https://jorgepintomac.github.io/vexplay-web/video/pelicula.mp4
+#EXTINF:-1 tvg-logo="https://jorgepintomac.github.io/vexplay-web/portadas/s5.jpg" group-title="Suspenso",Norte magnético S01E02 Nadie contesta
+https://jorgepintomac.github.io/vexplay-web/video/pelicula.mp4
+#EXTINF:-1 tvg-logo="https://jorgepintomac.github.io/vexplay-web/portadas/s5.jpg" group-title="Suspenso",Norte magnético S01E03 El muro
+https://jorgepintomac.github.io/vexplay-web/video/pelicula.mp4
+#EXTINF:-1 tvg-logo="https://jorgepintomac.github.io/vexplay-web/portadas/s5.jpg" group-title="Suspenso",Norte magnético S01E04 Dos versiones
+https://jorgepintomac.github.io/vexplay-web/video/pelicula.mp4
+#EXTINF:-1 tvg-logo="https://jorgepintomac.github.io/vexplay-web/portadas/s5.jpg" group-title="Suspenso",Norte magnético S01E05 La feria
+https://jorgepintomac.github.io/vexplay-web/video/pelicula.mp4
+#EXTINF:-1 tvg-logo="https://jorgepintomac.github.io/vexplay-web/portadas/s5.jpg" group-title="Suspenso",Norte magnético S01E06 Antes de que llueva
+https://jorgepintomac.github.io/vexplay-web/video/pelicula.mp4
+#EXTINF:-1 tvg-logo="https://jorgepintomac.github.io/vexplay-web/portadas/s5.jpg" group-title="Suspenso",Norte magnético S02E01 La carta
+https://jorgepintomac.github.io/vexplay-web/video/pelicula.mp4
+#EXTINF:-1 tvg-logo="https://jorgepintomac.github.io/vexplay-web/portadas/s5.jpg" group-title="Suspenso",Norte magnético S02E02 Nadie contesta
+https://jorgepintomac.github.io/vexplay-web/video/pelicula.mp4
+#EXTINF:-1 tvg-logo="https://jorgepintomac.github.io/vexplay-web/portadas/s5.jpg" group-title="Suspenso",Norte magnético S02E03 El muro
+https://jorgepintomac.github.io/vexplay-web/video/pelicula.mp4
+#EXTINF:-1 tvg-logo="https://jorgepintomac.github.io/vexplay-web/portadas/s5.jpg" group-title="Suspenso",Norte magnético S02E04 Dos versiones
+https://jorgepintomac.github.io/vexplay-web/video/pelicula.mp4
+#EXTINF:-1 tvg-logo="https://jorgepintomac.github.io/vexplay-web/portadas/s5.jpg" group-title="Suspenso",Norte magnético S02E05 La feria
+https://jorgepintomac.github.io/vexplay-web/video/pelicula.mp4
+#EXTINF:-1 tvg-logo="https://jorgepintomac.github.io/vexplay-web/portadas/s5.jpg" group-title="Suspenso",Norte magnético S02E06 Antes de que llueva
+https://jorgepintomac.github.io/vexplay-web/video/pelicula.mp4
+#EXTINF:-1 tvg-logo="https://jorgepintomac.github.io/vexplay-web/portadas/s6.jpg" group-title="Infantil",Taller de inventos S01E01 La carta
+https://jorgepintomac.github.io/vexplay-web/video/pelicula.mp4
+#EXTINF:-1 tvg-logo="https://jorgepintomac.github.io/vexplay-web/portadas/s6.jpg" group-title="Infantil",Taller de inventos S01E02 Nadie contesta
+https://jorgepintomac.github.io/vexplay-web/video/pelicula.mp4
+#EXTINF:-1 tvg-logo="https://jorgepintomac.github.io/vexplay-web/portadas/s6.jpg" group-title="Infantil",Taller de inventos S01E03 El muro
+https://jorgepintomac.github.io/vexplay-web/video/pelicula.mp4
+#EXTINF:-1 tvg-logo="https://jorgepintomac.github.io/vexplay-web/portadas/s6.jpg" group-title="Infantil",Taller de inventos S01E04 Dos versiones
+https://jorgepintomac.github.io/vexplay-web/video/pelicula.mp4
+#EXTINF:-1 tvg-logo="https://jorgepintomac.github.io/vexplay-web/portadas/s6.jpg" group-title="Infantil",Taller de inventos S01E05 La feria
+https://jorgepintomac.github.io/vexplay-web/video/pelicula.mp4
+#EXTINF:-1 tvg-logo="https://jorgepintomac.github.io/vexplay-web/portadas/s6.jpg" group-title="Infantil",Taller de inventos S01E06 Antes de que llueva
+https://jorgepintomac.github.io/vexplay-web/video/pelicula.mp4
+#EXTINF:-1 tvg-logo="https://jorgepintomac.github.io/vexplay-web/portadas/s6.jpg" group-title="Infantil",Taller de inventos S02E01 La carta
+https://jorgepintomac.github.io/vexplay-web/video/pelicula.mp4
+#EXTINF:-1 tvg-logo="https://jorgepintomac.github.io/vexplay-web/portadas/s6.jpg" group-title="Infantil",Taller de inventos S02E02 Nadie contesta
+https://jorgepintomac.github.io/vexplay-web/video/pelicula.mp4
+#EXTINF:-1 tvg-logo="https://jorgepintomac.github.io/vexplay-web/portadas/s6.jpg" group-title="Infantil",Taller de inventos S02E03 El muro
+https://jorgepintomac.github.io/vexplay-web/video/pelicula.mp4
+#EXTINF:-1 tvg-logo="https://jorgepintomac.github.io/vexplay-web/portadas/s6.jpg" group-title="Infantil",Taller de inventos S02E04 Dos versiones
+https://jorgepintomac.github.io/vexplay-web/video/pelicula.mp4
+#EXTINF:-1 tvg-logo="https://jorgepintomac.github.io/vexplay-web/portadas/s6.jpg" group-title="Infantil",Taller de inventos S02E05 La feria
+https://jorgepintomac.github.io/vexplay-web/video/pelicula.mp4
+#EXTINF:-1 tvg-logo="https://jorgepintomac.github.io/vexplay-web/portadas/s6.jpg" group-title="Infantil",Taller de inventos S02E06 Antes de que llueva
+https://jorgepintomac.github.io/vexplay-web/video/pelicula.mp4
+#EXTINF:-1 tvg-logo="https://jorgepintomac.github.io/vexplay-web/portadas/s7.jpg" group-title="Cultura",Cocina de barrio S01E01 La carta
+https://jorgepintomac.github.io/vexplay-web/video/pelicula.mp4
+#EXTINF:-1 tvg-logo="https://jorgepintomac.github.io/vexplay-web/portadas/s7.jpg" group-title="Cultura",Cocina de barrio S01E02 Nadie contesta
+https://jorgepintomac.github.io/vexplay-web/video/pelicula.mp4
+#EXTINF:-1 tvg-logo="https://jorgepintomac.github.io/vexplay-web/portadas/s7.jpg" group-title="Cultura",Cocina de barrio S01E03 El muro
+https://jorgepintomac.github.io/vexplay-web/video/pelicula.mp4
+#EXTINF:-1 tvg-logo="https://jorgepintomac.github.io/vexplay-web/portadas/s7.jpg" group-title="Cultura",Cocina de barrio S01E04 Dos versiones
+https://jorgepintomac.github.io/vexplay-web/video/pelicula.mp4
+#EXTINF:-1 tvg-logo="https://jorgepintomac.github.io/vexplay-web/portadas/s7.jpg" group-title="Cultura",Cocina de barrio S01E05 La feria
+https://jorgepintomac.github.io/vexplay-web/video/pelicula.mp4
+#EXTINF:-1 tvg-logo="https://jorgepintomac.github.io/vexplay-web/portadas/s7.jpg" group-title="Cultura",Cocina de barrio S01E06 Antes de que llueva
+https://jorgepintomac.github.io/vexplay-web/video/pelicula.mp4
+#EXTINF:-1 tvg-logo="https://jorgepintomac.github.io/vexplay-web/portadas/s7.jpg" group-title="Cultura",Cocina de barrio S02E01 La carta
+https://jorgepintomac.github.io/vexplay-web/video/pelicula.mp4
+#EXTINF:-1 tvg-logo="https://jorgepintomac.github.io/vexplay-web/portadas/s7.jpg" group-title="Cultura",Cocina de barrio S02E02 Nadie contesta
+https://jorgepintomac.github.io/vexplay-web/video/pelicula.mp4
+#EXTINF:-1 tvg-logo="https://jorgepintomac.github.io/vexplay-web/portadas/s7.jpg" group-title="Cultura",Cocina de barrio S02E03 El muro
+https://jorgepintomac.github.io/vexplay-web/video/pelicula.mp4
+#EXTINF:-1 tvg-logo="https://jorgepintomac.github.io/vexplay-web/portadas/s7.jpg" group-title="Cultura",Cocina de barrio S02E04 Dos versiones
+https://jorgepintomac.github.io/vexplay-web/video/pelicula.mp4
+#EXTINF:-1 tvg-logo="https://jorgepintomac.github.io/vexplay-web/portadas/s7.jpg" group-title="Cultura",Cocina de barrio S02E05 La feria
+https://jorgepintomac.github.io/vexplay-web/video/pelicula.mp4
+#EXTINF:-1 tvg-logo="https://jorgepintomac.github.io/vexplay-web/portadas/s7.jpg" group-title="Cultura",Cocina de barrio S02E06 Antes de que llueva
+https://jorgepintomac.github.io/vexplay-web/video/pelicula.mp4
+#EXTINF:-1 tvg-logo="https://jorgepintomac.github.io/vexplay-web/portadas/s8.jpg" group-title="Cultura",Planeta al detalle S01E01 La carta
+https://jorgepintomac.github.io/vexplay-web/video/pelicula.mp4
+#EXTINF:-1 tvg-logo="https://jorgepintomac.github.io/vexplay-web/portadas/s8.jpg" group-title="Cultura",Planeta al detalle S01E02 Nadie contesta
+https://jorgepintomac.github.io/vexplay-web/video/pelicula.mp4
+#EXTINF:-1 tvg-logo="https://jorgepintomac.github.io/vexplay-web/portadas/s8.jpg" group-title="Cultura",Planeta al detalle S01E03 El muro
+https://jorgepintomac.github.io/vexplay-web/video/pelicula.mp4
+#EXTINF:-1 tvg-logo="https://jorgepintomac.github.io/vexplay-web/portadas/s8.jpg" group-title="Cultura",Planeta al detalle S01E04 Dos versiones
+https://jorgepintomac.github.io/vexplay-web/video/pelicula.mp4
+#EXTINF:-1 tvg-logo="https://jorgepintomac.github.io/vexplay-web/portadas/s8.jpg" group-title="Cultura",Planeta al detalle S01E05 La feria
+https://jorgepintomac.github.io/vexplay-web/video/pelicula.mp4
+#EXTINF:-1 tvg-logo="https://jorgepintomac.github.io/vexplay-web/portadas/s8.jpg" group-title="Cultura",Planeta al detalle S01E06 Antes de que llueva
+https://jorgepintomac.github.io/vexplay-web/video/pelicula.mp4
+#EXTINF:-1 tvg-logo="https://jorgepintomac.github.io/vexplay-web/portadas/s8.jpg" group-title="Cultura",Planeta al detalle S02E01 La carta
+https://jorgepintomac.github.io/vexplay-web/video/pelicula.mp4
+#EXTINF:-1 tvg-logo="https://jorgepintomac.github.io/vexplay-web/portadas/s8.jpg" group-title="Cultura",Planeta al detalle S02E02 Nadie contesta
+https://jorgepintomac.github.io/vexplay-web/video/pelicula.mp4
+#EXTINF:-1 tvg-logo="https://jorgepintomac.github.io/vexplay-web/portadas/s8.jpg" group-title="Cultura",Planeta al detalle S02E03 El muro
+https://jorgepintomac.github.io/vexplay-web/video/pelicula.mp4
+#EXTINF:-1 tvg-logo="https://jorgepintomac.github.io/vexplay-web/portadas/s8.jpg" group-title="Cultura",Planeta al detalle S02E04 Dos versiones
+https://jorgepintomac.github.io/vexplay-web/video/pelicula.mp4
+#EXTINF:-1 tvg-logo="https://jorgepintomac.github.io/vexplay-web/portadas/s8.jpg" group-title="Cultura",Planeta al detalle S02E05 La feria
+https://jorgepintomac.github.io/vexplay-web/video/pelicula.mp4
+#EXTINF:-1 tvg-logo="https://jorgepintomac.github.io/vexplay-web/portadas/s8.jpg" group-title="Cultura",Planeta al detalle S02E06 Antes de que llueva
+https://jorgepintomac.github.io/vexplay-web/video/pelicula.mp4
