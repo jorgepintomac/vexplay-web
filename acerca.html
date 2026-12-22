@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>VexPlay: reproductor IPTV M3U</title>
+<meta name="description" content="VexPlay reproduce tu servicio de IPTV con logos, guía de programación, películas y series.">
+<link rel="icon" href="vexplay.svg" type="image/svg+xml">
+<style>
+@font-face { font-family: "Big Shoulders"; src: url(fuentes/BigShoulders-Bold.ttf); font-weight: 700; font-display: swap }
+@font-face { font-family: "Instrument Sans"; src: url(fuentes/InstrumentSans-Regular.ttf); font-display: swap }
+:root { color-scheme: dark }
+* { box-sizing: border-box }
+body { margin: 0; background: #0b1618; color: #c9d4d4; font: 17px/1.6 "Instrument Sans", system-ui, sans-serif }
+main, header { max-width: 720px; margin: 0 auto; padding: 0 20px }
+header { display: flex; align-items: center; gap: 12px; padding-top: 28px; flex-wrap: wrap }
+header img { width: 44px; height: 44px; border-radius: 10px }
+header strong { font: 700 28px/1 "Big Shoulders", sans-serif; color: #f4efe4; margin-right: auto }
+a { color: #f6c445 } a:focus-visible { outline: 3px solid #f4efe4; outline-offset: 3px }
+h1, h2 { font-family: "Big Shoulders", sans-serif; color: #f4efe4; line-height: 1.15; text-wrap: balance }
+h1 { font-size: 44px; margin: 44px 0 16px } h2 { font-size: 26px; margin: 36px 0 8px }
+p { margin: 0 0 14px; max-width: 65ch; overflow-wrap: anywhere } .mas { margin-top: 44px } main { padding-bottom: 72px }
+.hero { display: flex; align-items: center; gap: 22px; margin: 44px 0 8px } .hero img { width: 96px; height: 96px; border-radius: 22px; flex: none }
+.hero h1 { margin: 0 } .shots { display: flex; gap: 14px; overflow-x: auto; padding: 18px 0 8px; scroll-snap-type: x mandatory }
+.shots img { width: 200px; height: auto; border-radius: 14px; flex: none; scroll-snap-align: start }
+.grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 4px 28px } .grid h2 { font-size: 22px; margin: 22px 0 4px }
+.links { display: flex; gap: 22px; flex-wrap: wrap; margin-top: 44px } .nota { font-size: 15px; color: #9fb0b0 }
+</style>
+</head>
+<body>
+<header><img src="vexplay.svg" alt=""><strong>VexPlay</strong><a href="about.html" hreflang="en">English</a></header>
+<main>
+<div class="hero"><img src="vexplay.svg" alt=""><h1>Tus canales, en su lugar</h1></div>
+<p>VexPlay reproduce el servicio de televisión por internet que ya tienes. Conecta tu cuenta Xtream Codes, tu lista M3U o tu receptor Enigma2 y verás los canales con su logo, la programación, las películas con sus portadas y las series por temporadas.</p>
+<div class="shots"><img src="imagenes/es-1.jpg" width="400" height="869" alt="Canales con su logo" loading="lazy"><img src="imagenes/es-2.jpg" width="400" height="869" alt="La guía de programación" loading="lazy"><img src="imagenes/es-3.jpg" width="400" height="869" alt="Películas con su portada" loading="lazy"><img src="imagenes/es-4.jpg" width="400" height="869" alt="Series por temporadas" loading="lazy"></div>
+<div class="grid"><div><h2>Televisión en vivo</h2><p>Los canales salen agrupados por tema, con su logo y el programa que están dando.</p></div><div><h2>Guía de programación</h2><p>Lo que hay ahora y lo que viene. Lee la guía de tu proveedor y archivos XMLTV.</p></div><div><h2>Películas y series</h2><p>Portadas, año, sinopsis y reparto. Al terminar un capítulo empieza el siguiente.</p></div><div><h2>Canales abiertos aparte</h2><p>Las listas gratuitas que agregues tienen su propia pestaña, separada de tu IPTV pago.</p></div><div><h2>Control parental</h2><p>Bloquea grupos completos con un PIN de 4 dígitos.</p></div><div><h2>Tus datos se quedan contigo</h2><p>Sin anuncios, sin cuentas y sin estadísticas de uso. Tus claves se guardan en tu equipo.</p></div></div>
+<p class="mas">¿Todavía no tienes un servicio? Toca Probar con una muestra y recorre la app con canales y películas inventados.</p>
+<p class="nota">VexPlay no incluye, vende ni recomienda canales, listas o suscripciones. Usa solo contenido que tengas derecho a ver.</p>
+<p class="links"><a href="soporte.html">Soporte</a><a href="./">Política de privacidad</a><a href="terminos.html">Términos de uso</a></p>
+
+</main>
+</body>
+</html>

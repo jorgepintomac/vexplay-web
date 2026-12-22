@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>VexPlay: M3U IPTV Player</title>
+<meta name="description" content="VexPlay plays your IPTV service with channel logos, a program guide, movies and series.">
+<link rel="icon" href="vexplay.svg" type="image/svg+xml">
+<style>
+@font-face { font-family: "Big Shoulders"; src: url(fuentes/BigShoulders-Bold.ttf); font-weight: 700; font-display: swap }
+@font-face { font-family: "Instrument Sans"; src: url(fuentes/InstrumentSans-Regular.ttf); font-display: swap }
+:root { color-scheme: dark }
+* { box-sizing: border-box }
+body { margin: 0; background: #0b1618; color: #c9d4d4; font: 17px/1.6 "Instrument Sans", system-ui, sans-serif }
+main, header { max-width: 720px; margin: 0 auto; padding: 0 20px }
+header { display: flex; align-items: center; gap: 12px; padding-top: 28px; flex-wrap: wrap }
+header img { width: 44px; height: 44px; border-radius: 10px }
+header strong { font: 700 28px/1 "Big Shoulders", sans-serif; color: #f4efe4; margin-right: auto }
+a { color: #f6c445 } a:focus-visible { outline: 3px solid #f4efe4; outline-offset: 3px }
+h1, h2 { font-family: "Big Shoulders", sans-serif; color: #f4efe4; line-height: 1.15; text-wrap: balance }
+h1 { font-size: 44px; margin: 44px 0 16px } h2 { font-size: 26px; margin: 36px 0 8px }
+p { margin: 0 0 14px; max-width: 65ch; overflow-wrap: anywhere } .mas { margin-top: 44px } main { padding-bottom: 72px }
+.hero { display: flex; align-items: center; gap: 22px; margin: 44px 0 8px } .hero img { width: 96px; height: 96px; border-radius: 22px; flex: none }
+.hero h1 { margin: 0 } .shots { display: flex; gap: 14px; overflow-x: auto; padding: 18px 0 8px; scroll-snap-type: x mandatory }
+.shots img { width: 200px; height: auto; border-radius: 14px; flex: none; scroll-snap-align: start }
+.grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 4px 28px } .grid h2 { font-size: 22px; margin: 22px 0 4px }
+.links { display: flex; gap: 22px; flex-wrap: wrap; margin-top: 44px } .nota { font-size: 15px; color: #9fb0b0 }
+</style>
+</head>
+<body>
+<header><img src="vexplay.svg" alt=""><strong>VexPlay</strong><a href="acerca.html" hreflang="es">Español</a></header>
+<main>
+<div class="hero"><img src="vexplay.svg" alt=""><h1>Your channels, in their place</h1></div>
+<p>VexPlay plays the internet TV service you already have. Connect your Xtream Codes account, M3U playlist or Enigma2 receiver and browse channels with their logos, the program guide, movies with their posters and series by season.</p>
+<div class="shots"><img src="imagenes/en-1.jpg" width="400" height="869" alt="Channels with their logo" loading="lazy"><img src="imagenes/en-2.jpg" width="400" height="869" alt="The program guide" loading="lazy"><img src="imagenes/en-3.jpg" width="400" height="869" alt="Movies with their posters" loading="lazy"><img src="imagenes/en-4.jpg" width="400" height="869" alt="Series by season" loading="lazy"></div>
+<div class="grid"><div><h2>Live TV</h2><p>Channels are grouped by topic, with their logo and what is on right now.</p></div><div><h2>Program guide</h2><p>What is on now and next. It reads your provider's guide and XMLTV files.</p></div><div><h2>Movies and series</h2><p>Posters, year, synopsis and cast. When an episode ends, the next one starts.</p></div><div><h2>Open channels, kept apart</h2><p>Free playlists you add have their own tab, separate from your paid IPTV.</p></div><div><h2>Parental control</h2><p>Lock whole groups with a 4-digit PIN.</p></div><div><h2>Your data stays with you</h2><p>No ads, no accounts and no usage statistics. Your passwords are kept on your device.</p></div></div>
+<p class="mas">No service yet? Tap Try a sample and look around with made-up channels and movies.</p>
+<p class="nota">VexPlay does not include, sell or recommend channels, playlists or subscriptions. Only use content you have the right to watch.</p>
+<p class="links"><a href="support.html">Support</a><a href="en.html">Privacy policy</a><a href="terms.html">Terms of Service</a></p>
+
+</main>
+</body>
+</html>

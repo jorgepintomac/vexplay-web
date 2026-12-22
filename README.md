@@ -1,5 +1,9 @@
 # VexPlay
 
+Presentación: [español](https://jorgepintomac.github.io/vexplay-web/acerca.html) | [English](https://jorgepintomac.github.io/vexplay-web/about.html)
+
+Soporte: [español](https://jorgepintomac.github.io/vexplay-web/soporte.html) | [English](https://jorgepintomac.github.io/vexplay-web/support.html)
+
 Política de privacidad: [español](https://jorgepintomac.github.io/vexplay-web/) | [English](https://jorgepintomac.github.io/vexplay-web/en.html)
 
 Términos de uso: [español](https://jorgepintomac.github.io/vexplay-web/terminos.html) | [English](https://jorgepintomac.github.io/vexplay-web/terms.html)
